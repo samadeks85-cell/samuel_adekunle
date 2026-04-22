@@ -65,45 +65,46 @@ export default function HomeScreen() {
         </ThemedText>
       </ThemedView>
       <ThemedView style={styles.stepContainer}>
-        <ThemedText type="subtitle">Step 3: Push to GitHub</ThemedText>
-        <ThemedText type="defaultSemiBold">Step 1: Check git status</ThemedText>
+        <ThemedText type="subtitle">Step 3: Deploy to Production</ThemedText>
+        <ThemedText type="defaultSemiBold">Step 1: Build the app</ThemedText>
         <ThemedText>
-          {`Run `}
-          <ThemedText type="defaultSemiBold">git status</ThemedText>
-          {` to see all your changes`}
+          {`Build your app for production using `}
+          <ThemedText type="defaultSemiBold">eas build</ThemedText>
+          {` or `}
+          <ThemedText type="defaultSemiBold">expo build</ThemedText>
         </ThemedText>
       </ThemedView>
       
       <ThemedView style={styles.stepContainer}>
-        <ThemedText type="defaultSemiBold">Step 2: Add remote repository</ThemedText>
+        <ThemedText type="defaultSemiBold">Step 2: Configure app signing</ThemedText>
         <ThemedText>
-          {`Run `}
-          <ThemedText type="defaultSemiBold">git remote add origin [your-github-url]</ThemedText>
+          {`Set up iOS and Android signing certificates in your `}
+          <ThemedText type="defaultSemiBold">eas.json</ThemedText>
         </ThemedText>
       </ThemedView>
 
       <ThemedView style={styles.stepContainer}>
-        <ThemedText type="defaultSemiBold">Step 3: Stage your changes</ThemedText>
+        <ThemedText type="defaultSemiBold">Step 3: Submit to app stores</ThemedText>
         <ThemedText>
-          {`Run `}
-          <ThemedText type="defaultSemiBold">git add .</ThemedText>
-          {` to stage all files`}
+          {`Use `}
+          <ThemedText type="defaultSemiBold">eas submit</ThemedText>
+          {` to submit to the App Store or Google Play`}
         </ThemedText>
       </ThemedView>
 
       <ThemedView style={styles.stepContainer}>
-        <ThemedText type="defaultSemiBold">Step 4: Commit your changes</ThemedText>
+        <ThemedText type="defaultSemiBold">Step 4: Monitor your app</ThemedText>
         <ThemedText>
-          {`Run `}
-          <ThemedText type="defaultSemiBold">git commit -m "Your message"</ThemedText>
+          {`Track analytics and crashes using `}
+          <ThemedText type="defaultSemiBold">expo.dev dashboard</ThemedText>
         </ThemedText>
       </ThemedView>
 
       <ThemedView style={styles.stepContainer}>
-        <ThemedText type="defaultSemiBold">Step 5: Push to GitHub</ThemedText>
+        <ThemedText type="defaultSemiBold">Step 5: Update your app</ThemedText>
         <ThemedText>
-          {`Run `}
-          <ThemedText type="defaultSemiBold">git push -u origin main</ThemedText>
+          {`Push updates using EAS Updates: `}
+          <ThemedText type="defaultSemiBold">eas update</ThemedText>
         </ThemedText>
       </ThemedView>
     </ParallaxScrollView>
