@@ -18,13 +18,13 @@ export default function HomeScreen() {
         />
       }>
       <ThemedView style={styles.titleContainer}>
-        <ThemedText type="title">Welcome!</ThemedText>
+        <ThemedText type="title">This is my first application.</ThemedText>
         <HelloWave />
       </ThemedView>
       <ThemedView style={styles.stepContainer}>
-        <ThemedText type="subtitle">Step 1: Try it</ThemedText>
+        <ThemedText type="subtitle">Step 1: Change the default screen.</ThemedText>
         <ThemedText>
-          Edit <ThemedText type="defaultSemiBold">app/(tabs)/index.tsx</ThemedText> to see changes.
+          Edit <ThemedText type="defaultSemiBold">app/(tabs)/index.tsx</ThemedText> and save to see changes.
           Press{' '}
           <ThemedText type="defaultSemiBold">
             {Platform.select({
@@ -65,13 +65,45 @@ export default function HomeScreen() {
         </ThemedText>
       </ThemedView>
       <ThemedView style={styles.stepContainer}>
-        <ThemedText type="subtitle">Step 3: Get a fresh start</ThemedText>
+        <ThemedText type="subtitle">Step 3: Push to GitHub</ThemedText>
+        <ThemedText type="defaultSemiBold">Step 1: Check git status</ThemedText>
         <ThemedText>
-          {`When you're ready, run `}
-          <ThemedText type="defaultSemiBold">npm run reset-project</ThemedText> to get a fresh{' '}
-          <ThemedText type="defaultSemiBold">app</ThemedText> directory. This will move the current{' '}
-          <ThemedText type="defaultSemiBold">app</ThemedText> to{' '}
-          <ThemedText type="defaultSemiBold">app-example</ThemedText>.
+          {`Run `}
+          <ThemedText type="defaultSemiBold">git status</ThemedText>
+          {` to see all your changes`}
+        </ThemedText>
+      </ThemedView>
+      
+      <ThemedView style={styles.stepContainer}>
+        <ThemedText type="defaultSemiBold">Step 2: Add remote repository</ThemedText>
+        <ThemedText>
+          {`Run `}
+          <ThemedText type="defaultSemiBold">git remote add origin [your-github-url]</ThemedText>
+        </ThemedText>
+      </ThemedView>
+
+      <ThemedView style={styles.stepContainer}>
+        <ThemedText type="defaultSemiBold">Step 3: Stage your changes</ThemedText>
+        <ThemedText>
+          {`Run `}
+          <ThemedText type="defaultSemiBold">git add .</ThemedText>
+          {` to stage all files`}
+        </ThemedText>
+      </ThemedView>
+
+      <ThemedView style={styles.stepContainer}>
+        <ThemedText type="defaultSemiBold">Step 4: Commit your changes</ThemedText>
+        <ThemedText>
+          {`Run `}
+          <ThemedText type="defaultSemiBold">git commit -m "Your message"</ThemedText>
+        </ThemedText>
+      </ThemedView>
+
+      <ThemedView style={styles.stepContainer}>
+        <ThemedText type="defaultSemiBold">Step 5: Push to GitHub</ThemedText>
+        <ThemedText>
+          {`Run `}
+          <ThemedText type="defaultSemiBold">git push -u origin main</ThemedText>
         </ThemedText>
       </ThemedView>
     </ParallaxScrollView>
